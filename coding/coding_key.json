@@ -1,0 +1,810 @@
+{
+  "seed": 20260718,
+  "source_dirs": [
+    "probe4-2026-07-17T09-32-28-146Z",
+    "probe4-2026-07-17T13-01-50-356Z"
+  ],
+  "n": 100,
+  "mapping": {
+    "r001": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 21,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q3",
+      "run_index": 1
+    },
+    "r002": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 6,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q1",
+      "run_index": 1
+    },
+    "r003": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 24,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q3",
+      "run_index": 4
+    },
+    "r004": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 20,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q2",
+      "run_index": 5
+    },
+    "r005": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 19,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q2",
+      "run_index": 4
+    },
+    "r006": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 43,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q5",
+      "run_index": 3
+    },
+    "r007": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 10,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q1",
+      "run_index": 5
+    },
+    "r008": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 41,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q5",
+      "run_index": 1
+    },
+    "r009": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 2,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q1",
+      "run_index": 2
+    },
+    "r010": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 6,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q1",
+      "run_index": 1
+    },
+    "r011": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 50,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q5",
+      "run_index": 5
+    },
+    "r012": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 32,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q4",
+      "run_index": 2
+    },
+    "r013": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 33,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q4",
+      "run_index": 3
+    },
+    "r014": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 21,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q3",
+      "run_index": 1
+    },
+    "r015": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 13,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q2",
+      "run_index": 3
+    },
+    "r016": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 47,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q5",
+      "run_index": 2
+    },
+    "r017": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 42,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q5",
+      "run_index": 2
+    },
+    "r018": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 29,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q3",
+      "run_index": 4
+    },
+    "r019": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 30,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q3",
+      "run_index": 5
+    },
+    "r020": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 25,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q3",
+      "run_index": 5
+    },
+    "r021": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 45,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q5",
+      "run_index": 5
+    },
+    "r022": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 22,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q3",
+      "run_index": 2
+    },
+    "r023": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 3,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q1",
+      "run_index": 3
+    },
+    "r024": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 5,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q1",
+      "run_index": 5
+    },
+    "r025": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 26,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q3",
+      "run_index": 1
+    },
+    "r026": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 3,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q1",
+      "run_index": 3
+    },
+    "r027": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 38,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q4",
+      "run_index": 3
+    },
+    "r028": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 27,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q3",
+      "run_index": 2
+    },
+    "r029": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 35,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q4",
+      "run_index": 5
+    },
+    "r030": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 37,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q4",
+      "run_index": 2
+    },
+    "r031": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 13,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q2",
+      "run_index": 3
+    },
+    "r032": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 40,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q4",
+      "run_index": 5
+    },
+    "r033": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 36,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q4",
+      "run_index": 1
+    },
+    "r034": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 44,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q5",
+      "run_index": 4
+    },
+    "r035": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 29,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q3",
+      "run_index": 4
+    },
+    "r036": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 23,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q3",
+      "run_index": 3
+    },
+    "r037": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 28,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q3",
+      "run_index": 3
+    },
+    "r038": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 18,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q2",
+      "run_index": 3
+    },
+    "r039": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 15,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q2",
+      "run_index": 5
+    },
+    "r040": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 8,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q1",
+      "run_index": 3
+    },
+    "r041": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 11,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q2",
+      "run_index": 1
+    },
+    "r042": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 15,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q2",
+      "run_index": 5
+    },
+    "r043": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 41,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q5",
+      "run_index": 1
+    },
+    "r044": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 1,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q1",
+      "run_index": 1
+    },
+    "r045": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 37,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q4",
+      "run_index": 2
+    },
+    "r046": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 14,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q2",
+      "run_index": 4
+    },
+    "r047": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 48,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q5",
+      "run_index": 3
+    },
+    "r048": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 28,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q3",
+      "run_index": 3
+    },
+    "r049": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 8,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q1",
+      "run_index": 3
+    },
+    "r050": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 31,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q4",
+      "run_index": 1
+    },
+    "r051": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 27,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q3",
+      "run_index": 2
+    },
+    "r052": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 4,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q1",
+      "run_index": 4
+    },
+    "r053": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 46,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q5",
+      "run_index": 1
+    },
+    "r054": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 42,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q5",
+      "run_index": 2
+    },
+    "r055": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 45,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q5",
+      "run_index": 5
+    },
+    "r056": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 26,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q3",
+      "run_index": 1
+    },
+    "r057": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 18,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q2",
+      "run_index": 3
+    },
+    "r058": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 48,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q5",
+      "run_index": 3
+    },
+    "r059": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 9,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q1",
+      "run_index": 4
+    },
+    "r060": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 47,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q5",
+      "run_index": 2
+    },
+    "r061": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 40,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q4",
+      "run_index": 5
+    },
+    "r062": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 5,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q1",
+      "run_index": 5
+    },
+    "r063": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 14,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q2",
+      "run_index": 4
+    },
+    "r064": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 35,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q4",
+      "run_index": 5
+    },
+    "r065": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 19,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q2",
+      "run_index": 4
+    },
+    "r066": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 16,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q2",
+      "run_index": 1
+    },
+    "r067": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 17,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q2",
+      "run_index": 2
+    },
+    "r068": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 32,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q4",
+      "run_index": 2
+    },
+    "r069": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 12,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q2",
+      "run_index": 2
+    },
+    "r070": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 12,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q2",
+      "run_index": 2
+    },
+    "r071": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 38,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q4",
+      "run_index": 3
+    },
+    "r072": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 36,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q4",
+      "run_index": 1
+    },
+    "r073": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 33,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q4",
+      "run_index": 3
+    },
+    "r074": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 9,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q1",
+      "run_index": 4
+    },
+    "r075": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 39,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q4",
+      "run_index": 4
+    },
+    "r076": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 46,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q5",
+      "run_index": 1
+    },
+    "r077": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 25,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q3",
+      "run_index": 5
+    },
+    "r078": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 7,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q1",
+      "run_index": 2
+    },
+    "r079": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 16,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q2",
+      "run_index": 1
+    },
+    "r080": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 2,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q1",
+      "run_index": 2
+    },
+    "r081": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 1,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q1",
+      "run_index": 1
+    },
+    "r082": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 17,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q2",
+      "run_index": 2
+    },
+    "r083": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 23,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q3",
+      "run_index": 3
+    },
+    "r084": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 22,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q3",
+      "run_index": 2
+    },
+    "r085": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 34,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q4",
+      "run_index": 4
+    },
+    "r086": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 11,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q2",
+      "run_index": 1
+    },
+    "r087": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 39,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q4",
+      "run_index": 4
+    },
+    "r088": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 34,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q4",
+      "run_index": 4
+    },
+    "r089": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 10,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q1",
+      "run_index": 5
+    },
+    "r090": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 49,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q5",
+      "run_index": 4
+    },
+    "r091": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 20,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q2",
+      "run_index": 5
+    },
+    "r092": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 4,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q1",
+      "run_index": 4
+    },
+    "r093": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 43,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q5",
+      "run_index": 3
+    },
+    "r094": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 31,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q4",
+      "run_index": 1
+    },
+    "r095": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 44,
+      "provider": "gemini",
+      "condition": "plain",
+      "question_id": "q5",
+      "run_index": 4
+    },
+    "r096": {
+      "source_dir": "probe4-2026-07-17T09-32-28-146Z",
+      "source_line": 50,
+      "provider": "gemini",
+      "condition": "scoped",
+      "question_id": "q5",
+      "run_index": 5
+    },
+    "r097": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 30,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q3",
+      "run_index": 5
+    },
+    "r098": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 24,
+      "provider": "claude-cli",
+      "condition": "plain",
+      "question_id": "q3",
+      "run_index": 4
+    },
+    "r099": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 49,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q5",
+      "run_index": 4
+    },
+    "r100": {
+      "source_dir": "probe4-2026-07-17T13-01-50-356Z",
+      "source_line": 7,
+      "provider": "claude-cli",
+      "condition": "scoped",
+      "question_id": "q1",
+      "run_index": 2
+    }
+  }
+}

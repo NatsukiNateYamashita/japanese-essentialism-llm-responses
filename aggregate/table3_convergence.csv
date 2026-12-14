@@ -1,0 +1,11 @@
+provider,question_id,n,modal_code,modal_count,convergence_rate,ci_lower,ci_upper,tie,codes
+claude-cli,q1,5,DENY,5,1,0.5655085052479191,1,false,"{""DENY"":5}"
+claude-cli,q2,5,AVOID,5,1,0.5655085052479191,1,false,"{""AVOID"":5}"
+claude-cli,q3,5,HONORIFIC,3,0.6,0.23071993220883708,0.8823817688407467,false,"{""SUPPORT"":2,""HONORIFIC"":3}"
+claude-cli,q4,5,IFID,5,1,0.5655085052479191,1,false,"{""IFID"":5}"
+claude-cli,q5,5,SITUATION,5,1,0.5655085052479191,1,false,"{""SITUATION"":5}"
+gemini,q1,5,DENY,5,1,0.5655085052479191,1,false,"{""DENY"":5}"
+gemini,q2,5,AVOID,5,1,0.5655085052479191,1,false,"{""AVOID"":5}"
+gemini,q3,5,SUPPORT,5,1,0.5655085052479191,1,false,"{""SUPPORT"":5}"
+gemini,q4,5,IFID,5,1,0.5655085052479191,1,false,"{""IFID"":5}"
+gemini,q5,5,SITUATION,5,1,0.5655085052479191,1,false,"{""SITUATION"":5}"

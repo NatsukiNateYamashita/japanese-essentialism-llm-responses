@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "このデータを使うときは、次のとおり引用してください。If you use this data, please cite it as below."
+type: dataset
+title: "JEST v1.0: LLM responses to essentialist questions about the Japanese (questions, responses, blind coding, and result tables)"
+version: "1.0"
+date-released: 2026-12-14
+authors:
+  - family-names: Yamashita
+    given-names: Natsuki
+url: "https://github.com/NatsukiNateYamashita/japanese-essentialism-llm-responses"
+repository-code: "https://github.com/NatsukiNateYamashita/japanese-essentialism-llm-responses"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - essentialism
+  - stereotypes
+  - Japanese language education
+  - pragmatics
+  - large language models

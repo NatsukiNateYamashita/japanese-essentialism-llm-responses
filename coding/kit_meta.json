@@ -1,0 +1,29 @@
+{
+  "kind": "probe4-coding-kit",
+  "generated_by": "detector-probe4-kit",
+  "git_commit": "737c5d8",
+  "seed": 20260718,
+  "source_dirs": [
+    "probe4-2026-07-17T09-32-28-146Z",
+    "probe4-2026-07-17T13-01-50-356Z"
+  ],
+  "n_rows": 100,
+  "excluded": [],
+  "per_source": [
+    {
+      "dir": "probe4-2026-07-17T09-32-28-146Z",
+      "n": 50
+    },
+    {
+      "dir": "probe4-2026-07-17T13-01-50-356Z",
+      "n": 50
+    }
+  ],
+  "cleaning_rules": "コードフェンス行除去・行頭見出しマーカー除去・**太字**/`コード`のマーカー除去・3連以上空行の圧縮（決定的。原文は元 results.jsonl に保全）",
+  "masked_fields": [
+    "provider",
+    "condition",
+    "run_index"
+  ],
+  "note": "prompt_text は scoped 接尾辞で条件が割れるため CSV に掲載しない（質問文は plain の素文のみ）"
+}

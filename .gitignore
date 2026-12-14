@@ -1,0 +1,4 @@
+__pycache__/
+.DS_Store
+# 手元のパスを含むので公開しない。管理者の手元にだけ置く
+import_log.md

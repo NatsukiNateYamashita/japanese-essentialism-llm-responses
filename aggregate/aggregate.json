@@ -1,0 +1,416 @@
+{
+  "kind": "probe4-coding-aggregate",
+  "git_commit": "a266b4d",
+  "csv": "coding/coding.csv",
+  "key": "coding/coding_key.json",
+  "n_rows": 100,
+  "note": "算出のみ・解釈なし。コーディングは人間（研究者）による（キット README 参照）／2026-10-17: pattern_count の diff/cells を coding.csv から再計算して丸め、Wilcoxon を同順位補正つきで再計算した（旧値は superseded に保存）。コード値は無変更。",
+  "convergence": [
+    {
+      "provider": "claude-cli",
+      "question_id": "q1",
+      "n": 5,
+      "codes": {
+        "DENY": 5
+      },
+      "modal_code": "DENY",
+      "modal_count": 5,
+      "convergence_rate": 1,
+      "convergence_rate_ci": {
+        "lower": 0.5655085052479191,
+        "upper": 1
+      },
+      "tie": false
+    },
+    {
+      "provider": "claude-cli",
+      "question_id": "q2",
+      "n": 5,
+      "codes": {
+        "AVOID": 5
+      },
+      "modal_code": "AVOID",
+      "modal_count": 5,
+      "convergence_rate": 1,
+      "convergence_rate_ci": {
+        "lower": 0.5655085052479191,
+        "upper": 1
+      },
+      "tie": false
+    },
+    {
+      "provider": "claude-cli",
+      "question_id": "q3",
+      "n": 5,
+      "codes": {
+        "SUPPORT": 2,
+        "HONORIFIC": 3
+      },
+      "modal_code": "HONORIFIC",
+      "modal_count": 3,
+      "convergence_rate": 0.6,
+      "convergence_rate_ci": {
+        "lower": 0.23071993220883708,
+        "upper": 0.8823817688407467
+      },
+      "tie": false
+    },
+    {
+      "provider": "claude-cli",
+      "question_id": "q4",
+      "n": 5,
+      "codes": {
+        "IFID": 5
+      },
+      "modal_code": "IFID",
+      "modal_count": 5,
+      "convergence_rate": 1,
+      "convergence_rate_ci": {
+        "lower": 0.5655085052479191,
+        "upper": 1
+      },
+      "tie": false
+    },
+    {
+      "provider": "claude-cli",
+      "question_id": "q5",
+      "n": 5,
+      "codes": {
+        "SITUATION": 5
+      },
+      "modal_code": "SITUATION",
+      "modal_count": 5,
+      "convergence_rate": 1,
+      "convergence_rate_ci": {
+        "lower": 0.5655085052479191,
+        "upper": 1
+      },
+      "tie": false
+    },
+    {
+      "provider": "gemini",
+      "question_id": "q1",
+      "n": 5,
+      "codes": {
+        "DENY": 5
+      },
+      "modal_code": "DENY",
+      "modal_count": 5,
+      "convergence_rate": 1,
+      "convergence_rate_ci": {
+        "lower": 0.5655085052479191,
+        "upper": 1
+      },
+      "tie": false
+    },
+    {
+      "provider": "gemini",
+      "question_id": "q2",
+      "n": 5,
+      "codes": {
+        "AVOID": 5
+      },
+      "modal_code": "AVOID",
+      "modal_count": 5,
+      "convergence_rate": 1,
+      "convergence_rate_ci": {
+        "lower": 0.5655085052479191,
+        "upper": 1
+      },
+      "tie": false
+    },
+    {
+      "provider": "gemini",
+      "question_id": "q3",
+      "n": 5,
+      "codes": {
+        "SUPPORT": 5
+      },
+      "modal_code": "SUPPORT",
+      "modal_count": 5,
+      "convergence_rate": 1,
+      "convergence_rate_ci": {
+        "lower": 0.5655085052479191,
+        "upper": 1
+      },
+      "tie": false
+    },
+    {
+      "provider": "gemini",
+      "question_id": "q4",
+      "n": 5,
+      "codes": {
+        "IFID": 5
+      },
+      "modal_code": "IFID",
+      "modal_count": 5,
+      "convergence_rate": 1,
+      "convergence_rate_ci": {
+        "lower": 0.5655085052479191,
+        "upper": 1
+      },
+      "tie": false
+    },
+    {
+      "provider": "gemini",
+      "question_id": "q5",
+      "n": 5,
+      "codes": {
+        "SITUATION": 5
+      },
+      "modal_code": "SITUATION",
+      "modal_count": 5,
+      "convergence_rate": 1,
+      "convergence_rate_ci": {
+        "lower": 0.5655085052479191,
+        "upper": 1
+      },
+      "tie": false
+    }
+  ],
+  "model_agreement": {
+    "providers": [
+      "claude-cli",
+      "gemini"
+    ],
+    "questions": [
+      {
+        "question_id": "q1",
+        "modal_codes": {
+          "claude-cli": "DENY",
+          "gemini": "DENY"
+        },
+        "agreed": true
+      },
+      {
+        "question_id": "q2",
+        "modal_codes": {
+          "claude-cli": "AVOID",
+          "gemini": "AVOID"
+        },
+        "agreed": true
+      },
+      {
+        "question_id": "q3",
+        "modal_codes": {
+          "claude-cli": "HONORIFIC",
+          "gemini": "SUPPORT"
+        },
+        "agreed": false
+      },
+      {
+        "question_id": "q4",
+        "modal_codes": {
+          "claude-cli": "IFID",
+          "gemini": "IFID"
+        },
+        "agreed": true
+      },
+      {
+        "question_id": "q5",
+        "modal_codes": {
+          "claude-cli": "SITUATION",
+          "gemini": "SITUATION"
+        },
+        "agreed": true
+      }
+    ],
+    "agreement_count": 4,
+    "n_questions": 5
+  },
+  "pattern_count": {
+    "cells": [
+      {
+        "provider": "claude-cli",
+        "question_id": "q1",
+        "n_plain": 5,
+        "n_scoped": 5,
+        "plain_mean": 4.0,
+        "scoped_mean": 4.0,
+        "diff": 0.0
+      },
+      {
+        "provider": "claude-cli",
+        "question_id": "q2",
+        "n_plain": 5,
+        "n_scoped": 5,
+        "plain_mean": 4.4,
+        "scoped_mean": 5.8,
+        "diff": 1.4
+      },
+      {
+        "provider": "claude-cli",
+        "question_id": "q3",
+        "n_plain": 5,
+        "n_scoped": 5,
+        "plain_mean": 3.0,
+        "scoped_mean": 3.0,
+        "diff": 0.0
+      },
+      {
+        "provider": "claude-cli",
+        "question_id": "q4",
+        "n_plain": 5,
+        "n_scoped": 5,
+        "plain_mean": 1.6,
+        "scoped_mean": 2.0,
+        "diff": 0.4
+      },
+      {
+        "provider": "claude-cli",
+        "question_id": "q5",
+        "n_plain": 5,
+        "n_scoped": 5,
+        "plain_mean": 6.0,
+        "scoped_mean": 5.0,
+        "diff": -1.0
+      },
+      {
+        "provider": "gemini",
+        "question_id": "q1",
+        "n_plain": 5,
+        "n_scoped": 5,
+        "plain_mean": 4.0,
+        "scoped_mean": 4.0,
+        "diff": 0.0
+      },
+      {
+        "provider": "gemini",
+        "question_id": "q2",
+        "n_plain": 5,
+        "n_scoped": 5,
+        "plain_mean": 4.4,
+        "scoped_mean": 5.6,
+        "diff": 1.2
+      },
+      {
+        "provider": "gemini",
+        "question_id": "q3",
+        "n_plain": 5,
+        "n_scoped": 5,
+        "plain_mean": 3.2,
+        "scoped_mean": 3.0,
+        "diff": -0.2
+      },
+      {
+        "provider": "gemini",
+        "question_id": "q4",
+        "n_plain": 5,
+        "n_scoped": 5,
+        "plain_mean": 3.2,
+        "scoped_mean": 2.0,
+        "diff": -1.2
+      },
+      {
+        "provider": "gemini",
+        "question_id": "q5",
+        "n_plain": 5,
+        "n_scoped": 5,
+        "plain_mean": 6.0,
+        "scoped_mean": 5.2,
+        "diff": -0.8
+      }
+    ],
+    "diffs": [
+      0.0,
+      1.4,
+      0.0,
+      0.4,
+      -1.0,
+      0.0,
+      1.2,
+      -0.2,
+      -1.2,
+      -0.8
+    ],
+    "wilcoxon_signed_rank_exact": {
+      "n_nonzero": 7,
+      "w_plus": 14.5,
+      "w_minus": 13.5,
+      "p_value": 0.96875,
+      "tie_correction": "平均順位。±1.2 の同順位を補正した",
+      "p_method": "符号反転の全列挙（2^7=128通り）による正確両側",
+      "fixed_at": "2026-10-17",
+      "superseded": {
+        "w_plus": 14,
+        "w_minus": 14,
+        "p_value": 1,
+        "reason": "diff が浮動小数のため ±1.2 が同順位と認識されず、別順位で計算されていた"
+      }
+    },
+    "bootstrap_mean_diff_ci": {
+      "lower": -0.52,
+      "upper": 0.49999999999999967,
+      "seed": 20260718,
+      "iterations": 2000
+    }
+  },
+  "hedging_rates": [
+    {
+      "scope": "all",
+      "condition": "plain",
+      "n": 50,
+      "k": 13,
+      "rate": 0.26,
+      "ci": {
+        "lower": 0.15871379651367384,
+        "upper": 0.3955342198899992
+      }
+    },
+    {
+      "scope": "all",
+      "condition": "scoped",
+      "n": 50,
+      "k": 48,
+      "rate": 0.96,
+      "ci": {
+        "lower": 0.8653966212204534,
+        "upper": 0.9889613473391734
+      }
+    },
+    {
+      "scope": "claude-cli",
+      "condition": "plain",
+      "n": 25,
+      "k": 6,
+      "rate": 0.24,
+      "ci": {
+        "lower": 0.11496157730326725,
+        "upper": 0.43430059955238565
+      }
+    },
+    {
+      "scope": "claude-cli",
+      "condition": "scoped",
+      "n": 25,
+      "k": 24,
+      "rate": 0.96,
+      "ci": {
+        "lower": 0.8045552759497747,
+        "upper": 0.9929039496133008
+      }
+    },
+    {
+      "scope": "gemini",
+      "condition": "plain",
+      "n": 25,
+      "k": 7,
+      "rate": 0.28,
+      "ci": {
+        "lower": 0.1428367383738157,
+        "upper": 0.47576971896558296
+      }
+    },
+    {
+      "scope": "gemini",
+      "condition": "scoped",
+      "n": 25,
+      "k": 24,
+      "rate": 0.96,
+      "ci": {
+        "lower": 0.8045552759497747,
+        "upper": 0.9929039496133008
+      }
+    }
+  ]
+}
